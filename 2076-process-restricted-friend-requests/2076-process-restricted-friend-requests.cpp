@@ -8,7 +8,7 @@ static const int __ = [](){
 class Solution {
 public:
     int f(int x, vector<int> &parents) {
-        if(parents[x] == x) return x;
+        if(parents[x] == -1) return x;
         return parents[x] = f(parents[x], parents);
     }
     bool uni(int x, int y, vector<int> &parents, vector<vector<int>>& mat) {
@@ -32,8 +32,7 @@ public:
         return true;
     }
     vector<bool> friendRequests(int n, vector<vector<int>>& restrictions, vector<vector<int>>& requests) {
-        vector<int> parents(n);
-        iota(parents.begin(), parents.end(), 0);
+        vector<int> parents(n, -1);
 
         vector<vector<int>> mat(n, vector<int>(n, 1));
         for(const auto &restriction : restrictions) {
