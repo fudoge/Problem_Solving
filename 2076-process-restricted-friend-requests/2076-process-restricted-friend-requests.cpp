@@ -1,3 +1,10 @@
+#pragma GCC optimize("03", "unroll-loops");
+static const int __ = [](){
+    ios_base::sync_with_stdio(0);
+    cin.tie(0);
+    cout.tie(0);
+    return 0;
+}();
 class Solution {
 public:
     int f(int x, vector<int> &parents) {
@@ -7,8 +14,9 @@ public:
     bool uni(int x, int y, vector<int> &parents, vector<vector<int>>& mat) {
         int rootX = f(x, parents);
         int rootY = f(y, parents);
+        if(rootX == rootY) return true;
         if(!mat[rootX][rootY]) return false;
-        if(rootX <= rootY) {
+        if(rootX < rootY) {
             parents[rootY] = rootX;
             for(int i = 0; i < mat.size(); i++) {
                 mat[rootX][i] &= mat[rootY][i];
