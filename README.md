@@ -397,6 +397,7 @@
 | [0776-n-ary-tree-postorder-traversal](https://github.com/fudoge/Problem_Solving/tree/master/0776-n-ary-tree-postorder-traversal) |
 | [0984-most-stones-removed-with-same-row-or-column](https://github.com/fudoge/Problem_Solving/tree/master/0984-most-stones-removed-with-same-row-or-column) |
 | [0999-regions-cut-by-slashes](https://github.com/fudoge/Problem_Solving/tree/master/0999-regions-cut-by-slashes) |
+| [1202-smallest-string-with-swaps](https://github.com/fudoge/Problem_Solving/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1207-delete-nodes-and-return-forest](https://github.com/fudoge/Problem_Solving/tree/master/1207-delete-nodes-and-return-forest) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/fudoge/Problem_Solving/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1267-count-servers-that-communicate](https://github.com/fudoge/Problem_Solving/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -420,6 +421,7 @@
 | ------- | ------- |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/fudoge/Problem_Solving/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0999-regions-cut-by-slashes](https://github.com/fudoge/Problem_Solving/tree/master/0999-regions-cut-by-slashes) |
+| [1202-smallest-string-with-swaps](https://github.com/fudoge/Problem_Solving/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/fudoge/Problem_Solving/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1267-count-servers-that-communicate](https://github.com/fudoge/Problem_Solving/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1424-maximum-candies-you-can-get-from-boxes](https://github.com/fudoge/Problem_Solving/tree/master/1424-maximum-candies-you-can-get-from-boxes) |
@@ -492,6 +494,7 @@
 | [1002-maximum-width-ramp](https://github.com/fudoge/Problem_Solving/tree/master/1002-maximum-width-ramp) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/fudoge/Problem_Solving/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1196-filling-bookcase-shelves](https://github.com/fudoge/Problem_Solving/tree/master/1196-filling-bookcase-shelves) |
+| [1202-smallest-string-with-swaps](https://github.com/fudoge/Problem_Solving/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1207-delete-nodes-and-return-forest](https://github.com/fudoge/Problem_Solving/tree/master/1207-delete-nodes-and-return-forest) |
 | [1240-stone-game-ii](https://github.com/fudoge/Problem_Solving/tree/master/1240-stone-game-ii) |
 | [1256-rank-transform-of-an-array](https://github.com/fudoge/Problem_Solving/tree/master/1256-rank-transform-of-an-array) |
@@ -661,6 +664,7 @@
 | [0999-regions-cut-by-slashes](https://github.com/fudoge/Problem_Solving/tree/master/0999-regions-cut-by-slashes) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/fudoge/Problem_Solving/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1189-maximum-number-of-balloons](https://github.com/fudoge/Problem_Solving/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/fudoge/Problem_Solving/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1207-delete-nodes-and-return-forest](https://github.com/fudoge/Problem_Solving/tree/master/1207-delete-nodes-and-return-forest) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/fudoge/Problem_Solving/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1256-rank-transform-of-an-array](https://github.com/fudoge/Problem_Solving/tree/master/1256-rank-transform-of-an-array) |
@@ -769,6 +773,7 @@
 | [0719-find-k-th-smallest-pair-distance](https://github.com/fudoge/Problem_Solving/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0726-number-of-atoms](https://github.com/fudoge/Problem_Solving/tree/master/0726-number-of-atoms) |
 | [0948-sort-an-array](https://github.com/fudoge/Problem_Solving/tree/master/0948-sort-an-array) |
+| [1202-smallest-string-with-swaps](https://github.com/fudoge/Problem_Solving/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1256-rank-transform-of-an-array](https://github.com/fudoge/Problem_Solving/tree/master/1256-rank-transform-of-an-array) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/fudoge/Problem_Solving/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1333-sort-the-jumbled-numbers](https://github.com/fudoge/Problem_Solving/tree/master/1333-sort-the-jumbled-numbers) |
@@ -1001,6 +1006,7 @@
 | [1058-lexicographically-smallest-equivalent-string](https://github.com/fudoge/Problem_Solving/tree/master/1058-lexicographically-smallest-equivalent-string) |
 | [1189-maximum-number-of-balloons](https://github.com/fudoge/Problem_Solving/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1197-parsing-a-boolean-expression](https://github.com/fudoge/Problem_Solving/tree/master/1197-parsing-a-boolean-expression) |
+| [1202-smallest-string-with-swaps](https://github.com/fudoge/Problem_Solving/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1298-reverse-substrings-between-each-pair-of-parentheses](https://github.com/fudoge/Problem_Solving/tree/master/1298-reverse-substrings-between-each-pair-of-parentheses) |
 | [1304-longest-happy-string](https://github.com/fudoge/Problem_Solving/tree/master/1304-longest-happy-string) |
 | [1473-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/fudoge/Problem_Solving/tree/master/1473-find-the-longest-substring-containing-vowels-in-even-counts) |
@@ -1453,6 +1459,7 @@
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/fudoge/Problem_Solving/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/fudoge/Problem_Solving/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [2076-process-restricted-friend-requests](https://github.com/fudoge/Problem_Solving/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/fudoge/Problem_Solving/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
