@@ -398,6 +398,7 @@
 | [0984-most-stones-removed-with-same-row-or-column](https://github.com/fudoge/Problem_Solving/tree/master/0984-most-stones-removed-with-same-row-or-column) |
 | [0999-regions-cut-by-slashes](https://github.com/fudoge/Problem_Solving/tree/master/0999-regions-cut-by-slashes) |
 | [1202-smallest-string-with-swaps](https://github.com/fudoge/Problem_Solving/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/fudoge/Problem_Solving/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1207-delete-nodes-and-return-forest](https://github.com/fudoge/Problem_Solving/tree/master/1207-delete-nodes-and-return-forest) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/fudoge/Problem_Solving/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1267-count-servers-that-communicate](https://github.com/fudoge/Problem_Solving/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -422,6 +423,7 @@
 | [0515-find-largest-value-in-each-tree-row](https://github.com/fudoge/Problem_Solving/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0999-regions-cut-by-slashes](https://github.com/fudoge/Problem_Solving/tree/master/0999-regions-cut-by-slashes) |
 | [1202-smallest-string-with-swaps](https://github.com/fudoge/Problem_Solving/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/fudoge/Problem_Solving/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/fudoge/Problem_Solving/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1267-count-servers-that-communicate](https://github.com/fudoge/Problem_Solving/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1424-maximum-candies-you-can-get-from-boxes](https://github.com/fudoge/Problem_Solving/tree/master/1424-maximum-candies-you-can-get-from-boxes) |
@@ -454,6 +456,7 @@
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/fudoge/Problem_Solving/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1431-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/fudoge/Problem_Solving/tree/master/1431-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2472-build-a-matrix-with-conditions](https://github.com/fudoge/Problem_Solving/tree/master/2472-build-a-matrix-with-conditions) |
 ## Union Find
@@ -1466,6 +1469,7 @@
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/fudoge/Problem_Solving/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/fudoge/Problem_Solving/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/fudoge/Problem_Solving/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Least Common Multiple
@@ -1484,4 +1488,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/fudoge/Problem_Solving/tree/main/1201-ugly-number-iii/) | Medium |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/fudoge/Problem_Solving/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 <!---LeetCode Topics End-->
