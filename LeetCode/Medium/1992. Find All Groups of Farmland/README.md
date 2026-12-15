@@ -4,7 +4,7 @@
 
 ### 성능 요약
 
-메모리: 61.5 MB (Beats 72.42%), 시간: 24 ms (Beats 71.59%), 언어: C++
+메모리: 61.7 MB (Beats 72.14%), 시간: 23 ms (Beats 73.54%), 언어: C++
 
 ### 분류
 
@@ -12,6 +12,6 @@ Array, Depth-First Search, Breadth-First Search, Matrix
 
 ### 제출 일자
 
-2026년 12월 15일 09:46:52
+2026년 12월 15일 09:47:45
 
 > 출처: LeetCode, https://leetcode.com/
